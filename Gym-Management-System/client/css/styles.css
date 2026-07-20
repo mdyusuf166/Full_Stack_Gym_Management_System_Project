@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+.sidebar {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0d6efd, #0b3d91);
+}
+
+.card-stat {
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.login-card {
+  max-width: 420px;
+  margin: 80px auto;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.table-responsive {
+  border-radius: 12px;
+}
